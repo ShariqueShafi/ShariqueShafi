@@ -3,7 +3,7 @@
 </div>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3500&pause=1200&color=2E86AB&center=true&vCenter=true&multiline=true&width=700&height=80&lines=MBA+(Finance+%26+IT)+%E2%80%A2+IIM+Sirmaur;Building+ML+models%2C+dashboards+and+prototypes;Open+to+relocate+across+India" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3500&pause=1200&color=2E86AB&center=true&vCenter=true&multiline=true&width=700&height=80&lines=MBA+(Finance+%26+IT)+%E2%80%A2+IIM+Sirmaur;Building+ML+models%2C+dashboards+and+prototypes" alt="Typing SVG" />
 </p>
 
 <div align="center">
@@ -22,7 +22,7 @@
 
 MBA (Finance & IT), IIM Sirmaur (2024–2026) | B.Com (Hons.) Accounts, University of Delhi.  
 I build machine learning models, data dashboards, and financial analysis that help teams make decisions — with project-based AI/ML experience, summer internship work at PAPN, and 19 months of finance & operations experience at Urooj.  
-Available immediately · Open to relocate anywhere in India · Target roles: **Data Analytics, Data Science, AI/ML, FP&A, Founder's Office**.
+Available immediately · Target roles: **Data Analytics, Data Science, AI/ML, FP&A, Founder's Office**.
 
 - 🌐 **Portfolio:** [sharique-shafi-portfolio.netlify.app](https://sharique-shafi-portfolio.netlify.app/)
 - 📄 **Resume:** [Master Resume (PDF)](https://sharique-shafi-portfolio.netlify.app/assets/Sharique_Shafi_Resume.pdf)
