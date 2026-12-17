@@ -1,5 +1,6 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a1a2e,100:2E86AB&height=250&section=header&text=Sharique%20Shafi&fontSize=70&fontColor=E2E8F0&fontAlignY=35&desc=Data%20%26%20AI%20%7C%20MBA%20(Finance%20%26%20IT)%2C%20IIM%20Sirmaur&descAlignY=55&descAlign=50&descSize=18&animation=fadeIn" width="100%" alt="Header" />
+  <h1>Sharique Shafi</h1>
+  <p><strong>Data &amp; AI | MBA (Finance &amp; IT), IIM Sirmaur</strong></p>
 </div>
 
 <p align="center">
