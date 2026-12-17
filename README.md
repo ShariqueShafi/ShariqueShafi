@@ -1,6 +1,5 @@
 <div align="center">
   <h1>Sharique Shafi</h1>
-  <p><strong>Data &amp; AI | MBA (Finance &amp; IT), IIM Sirmaur</strong></p>
 </div>
 
 <p align="center">
